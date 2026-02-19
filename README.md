@@ -21,5 +21,10 @@ Load management in the NBA has become one of the most debated issues in modern s
 ## Why This Matters
 
 Load management illustrates a broader challenge in data science: metrics can optimize for specific outcomes (player efficiency, injury prevention) while creating unintended tradeoffs (fan dissatisfaction, competitive balance concerns). 
-
 This project explores how analytical decision-making interacts with incentives and stakeholder values.
+
+## Key Insights
+
+- Load management optimizes short-term health metrics but introduces measurable tradeoffs in fan experience and competitive balance.
+- Incentive structures between teams, players, and the league are not fully aligned.
+- Data-driven decisions are only as good as the metrics chosen and the stakeholders prioritized.
