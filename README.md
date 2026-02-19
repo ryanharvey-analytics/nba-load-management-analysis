@@ -1,6 +1,6 @@
 # NBA Load Management: Incentives, Tradeoffs, and Data Science Implications
 
-This project is a research-based presentation on NBA load management, focusing on how teams balance player health, competitive outcomes, and stakeholder incentives.
+Load management in the NBA has become one of the most debated issues in modern sports. Teams balance player health, competitive outcomes, revenue incentives, and fan expectations—often using data-driven arguments to justify strategic rest decisions.
 
 ## Contents
 - **Slides:** `slides/`
@@ -17,3 +17,9 @@ This project is a research-based presentation on NBA load management, focusing o
 - Analytical framing of a real-world decision problem
 - Clear communication of tradeoffs and stakeholder incentives
 - Sports analytics literacy and applied data science reasoning
+
+## Why This Matters
+
+Load management illustrates a broader challenge in data science: metrics can optimize for specific outcomes (player efficiency, injury prevention) while creating unintended tradeoffs (fan dissatisfaction, competitive balance concerns). 
+
+This project explores how analytical decision-making interacts with incentives and stakeholder values.
